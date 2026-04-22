@@ -1,0 +1,31 @@
+{
+  "modinfo": {
+    "title": "AntumbraSword Lower HP",
+    "version": "1.0",
+    "description": "Lowers HP-like values for MiddleBoss_AntumbraSword_TwoHandGiantSword_53113.",
+    "author": "maxtremee"
+  },
+  "format": 2,
+  "patches": [
+    {
+      "game_file": "gamedata/characterinfo.pabgb",
+      "source_group": "0008",
+      "changes": [
+        {
+          "entry": "MiddleBoss_AntumbraSword_TwoHandGiantSword_53113",
+          "rel_offset": 696,
+          "original": "168b0100",
+          "patched": "88130000",
+          "label": "HP: 101142 -> 5000"
+        },
+        {
+          "entry": "MiddleBoss_AntumbraSword_TwoHandGiantSword_53113",
+          "rel_offset": 760,
+          "original": "06bf0100",
+          "patched": "88130000",
+          "label": "Stamina: 114438 -> 5000"
+        }
+      ]
+    }
+  ]
+}
